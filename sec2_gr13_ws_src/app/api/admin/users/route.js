@@ -67,7 +67,7 @@ import bcrypt from 'bcrypt';
 // //   "email": "testadmin2@postman.com",
 // //   "phone": "0899999999",
 // //   "password": "password123",
-// //   "role": "customer"
+// //   "role": "admin"
 // // 
 // // 
 //
