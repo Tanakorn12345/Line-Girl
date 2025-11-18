@@ -119,9 +119,9 @@ npm run dev
 **🧪 Test API สำหรับตรวจสอบการทำงาน**
 ในโปรเจกต์นี้ มี API หลักที่ใช้ทดสอบระบบฝั่ง Back-end ดังนี้:
 🔐 Admin API
-📁 ไฟล์: app/api/admin/users/route.js
+📁**ไฟล์: app/api/admin/users/route.js**
 ใช้ทดสอบการจัดการผู้ใช้ (Customer, Shop, Admin) — เช่น การดึงข้อมูลผู้ใช้ทั้งหมด, การสร้าง, อัปเดต หรือการลบ
 
 **🍴 Restaurant (Shop) API**
-📁 ไฟล์: app/api/manage/menus/route.js
+📁 **ไฟล์: app/api/manage/menus/route.js**
 ใช้ทดสอบการจัดการเมนูร้านอาหาร เช่น เพิ่มเมนู, แก้ไขเมนู, ลบเมนู หรืออัปโหลดรูปภาพ
